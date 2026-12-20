@@ -1,0 +1,14 @@
+temperatures = []
+
+n = int(input("Enter number of temperature readings: "))
+
+for i in range(n):
+    temp = float(input(f"Enter temperature {i+1}: "))
+    temperatures.append(temp)
+
+average = sum(temperatures) / len(temperatures)
+
+print("\nTemperature Readings:", temperatures)
+print("Average Temperature:", average)
+print("Maximum Temperature:", max(temperatures))
+print("Minimum Temperature:", min(temperatures))

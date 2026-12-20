@@ -1,0 +1,53 @@
+# WEEK 1 – PYTHON BASICS
+## Summary of Concepts Learned
+
+### 1. Introduction to Python
+Python is a high-level, interpreted and general-purpose programming language. It is widely used in data science, automation, artificial intelligence and software development.
+
+### 2. Variables and Data Types
+Learned how to declare variables and store different types of data.
+
+- int – Integer values
+- float – Decimal values
+- str – String values
+- bool – Boolean values (True/False)
+
+### 3. Operators
+Practised different operators in Python:
+
+- Arithmetic operators (+, -, *, /, %, **)
+- Comparison operators (==, !=, >, <, >=, <=)
+- Logical operators (and, or, not)
+
+### 4. Input and Output
+Used `input()` to accept user input and `print()` to display results.
+
+### 5. Conditional Statements
+Implemented decision-making using:
+- if statement
+- if-else statement
+- if-elif-else statement
+
+### 6. Loops
+Practised iteration using:
+- For loop
+- While loop
+
+Loops help execute a block of code repeatedly.
+
+### 7. Practical Implementation
+
+**Program 1: Temperature Converter**
+Created a program to convert temperature from Celsius to Fahrenheit.
+
+**Program 2: Simple Calculator**
+Developed a calculator to perform addition, subtraction, multiplication and division.
+
+**Program 3: Average Temperature Calculator**
+Created a program to accept multiple temperature readings and calculate:
+- Average temperature
+- Maximum temperature
+- Minimum temperature
+
+### 8. Learning Outcome
+Successfully practised Python fundamentals and developed basic programs using variables, operators, conditional statements and loops. Gained practical experience in accepting user input, performing calculations and displaying results.

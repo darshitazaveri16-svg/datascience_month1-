@@ -1,0 +1,41 @@
+# WEEK 4 – DATA VISUALIZATION
+
+## Summary of Concepts Learned
+
+### 1. Introduction to Data Visualization
+Data visualization represents data through graphical formats to make information easier to understand and interpret.
+
+### 2. Matplotlib
+Learned to create visualizations using Matplotlib:
+- Line charts
+- Bar charts
+- Scatter plots
+- Histograms
+- Chart titles, labels and legends
+
+### 3. Seaborn
+Learned to create statistical visualizations using Seaborn:
+- Scatter plots
+- Histograms
+- Box plots
+- Bar plots
+- Heatmaps
+
+### 4. Data Analysis Through Visualization
+Practiced representing student performance and product sales data through charts.
+
+### 5. Heatmaps and Correlation
+Learned to use correlation matrices and heatmaps to understand relationships between numerical variables.
+
+### 6. Practical Project – Student Performance Visualization
+Created charts to analyze:
+- Student average marks.
+- Subject-wise performance.
+- Distribution of marks.
+- Correlation between subjects.
+
+### 7. Product Sales Analysis
+Created visualizations to compare product sales, profit and sales distribution.
+
+### Learning Outcome
+Learned how to visualize datasets using Matplotlib and Seaborn and interpret patterns, comparisons and relationships in data.

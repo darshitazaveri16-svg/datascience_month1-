@@ -1,0 +1,49 @@
+# WEEK 3 – NUMPY AND PANDAS
+
+## Summary of Concepts Learned
+
+### 1. Introduction to NumPy
+NumPy is a Python library used for numerical computing and working with arrays.
+
+### 2. NumPy Arrays
+- Creating one-dimensional and two-dimensional arrays.
+- Understanding array shape and dimensions.
+- Performing indexing and slicing.
+- Performing mathematical operations on arrays.
+
+### 3. NumPy Statistical Operations
+Learned to calculate:
+- Mean
+- Median
+- Maximum
+- Minimum
+- Sum
+
+### 4. Introduction to Pandas
+Pandas is a Python library used for data manipulation and analysis.
+
+### 5. Pandas Series and DataFrames
+- Series: A one-dimensional labeled data structure.
+- DataFrame: A two-dimensional tabular data structure.
+
+### 6. Data Selection and Indexing
+Practiced selecting columns, accessing rows, filtering records and displaying the first few rows.
+
+### 7. Data Analysis
+Performed basic analysis on a student dataset, including:
+- Average marks.
+- Highest and lowest marks.
+- Identifying the top-performing student.
+- Filtering students based on marks.
+- Sorting records.
+
+### 8. Data Cleaning
+Practiced:
+- Identifying missing values.
+- Removing duplicate records.
+- Filling missing values.
+- Filtering unwanted records.
+- Resetting the DataFrame index.
+
+### Learning Outcome
+Learned how to use NumPy and Pandas for numerical operations, data manipulation, basic data analysis and data cleaning.

@@ -1,0 +1,35 @@
+# WEEK 2 – DATA STRUCTURES AND FUNCTIONS
+
+## Summary of Concepts Learned
+
+### 1. Python Data Structures
+- Lists: Used to store multiple values in an ordered and changeable collection.
+- Tuples: Used to store ordered values that cannot be changed.
+- Dictionaries: Used to store data in key-value pairs.
+- Sets: Used to store unique values without duplicates.
+
+### 2. List Comprehension
+Learned to create lists in a shorter and more readable way using expressions and conditions.
+
+### 3. Python Functions
+Learned to define and call functions using `def`, pass parameters, and return results.
+
+### 4. Lambda Functions
+Learned to create small anonymous functions using the `lambda` keyword.
+
+### 5. Recursion
+Learned how a function can call itself to solve problems such as factorial and sum of numbers.
+
+### 6. Map, Filter and Reduce
+- Map: Applies a function to every item.
+- Filter: Selects items that satisfy a condition.
+- Reduce: Combines items into a single result.
+
+### 7. Practical Implementation – Data Cleaning
+Created a student dataset and performed:
+- Duplicate record removal.
+- Missing value removal.
+- Filtering students with marks above 70.
+
+### Learning Outcome
+Practiced Python data structures, functions, lambda expressions, recursion and basic data cleaning techniques.
